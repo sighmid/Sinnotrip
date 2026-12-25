@@ -2,7 +2,7 @@ const $ = selector => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const group = (key, title, photos, time, description) => ({key, title, photos, time, description});
 const village = group('dharamkot', 'Alt Life Stays, Dharamkot', [
-  'Private room with a view at Alt Life Stays', 'Hillside view from the balcony', 'Friends gathered in the café at Alt Life'
+  'Dharamkot village on a forested hillside under a blue sky', 'Hillside view from the balcony'
 ]);
 const naddi = group('naddi', 'Naddi View Point', [
   'The Dhauladhar range from the viewpoint', 'Sunlit haze over the ridges', 'The last light over Naddi'
@@ -72,7 +72,8 @@ let activeGroup;
 let activePhoto;
 function setPhoto(image, place, index) {
   image.alt = place.photos[index];
-  image.src = 'photos/' + place.key + '-' + (index + 1) + '.webp?v=stay3';
+  const version = place === village ? 'stay4' : 'stay3';
+  image.src = 'photos/' + place.key + '-' + (index + 1) + '.webp?v=' + version;
 }
 function movePhoto(step) {
   const count = activeGroup.photos.length;

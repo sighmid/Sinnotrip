@@ -7,7 +7,7 @@ To change a picture, open the photos folder. Save your new picture as WebP, then
 
 The cover uses cover.webp for wide screens and cover-mobile.webp for portrait screens. Use a wide 16:9 photo and a vertical 9:16 photo respectively. Keep the centre-left of each image clear of faces or important details so the title is readable.
 
-Alt Life Stays, Dharamkot     dharamkot-1 through 3
+Alt Life Stays, Dharamkot     dharamkot-1 and 2
 McLeod Ganj Square             square-1 and 2
 Dalai Lama Temple              temple-1 through 3
 McLeod Ganj Market             market-1 and 2

@@ -9,17 +9,12 @@ const credits = [
   {
     "file": "dharamkot-1.webp",
     "author": "Alt Life Stays, Dharamkot on Tripadvisor",
-    "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/22/32/1e/caption.jpg?w=1200&h=1200&s=1"
+    "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/2a/9b/5f/getlstd-property-photo.jpg?w=700&h=400&s=1"
   },
   {
     "file": "dharamkot-2.webp",
     "author": "Alt Life Stays, Dharamkot on Tripadvisor",
     "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/22/31/f6/wake-up-to-peaceful-himalayan.jpg?w=1200&h=1200&s=1"
-  },
-  {
-    "file": "dharamkot-3.webp",
-    "author": "Alt Life Stays, Dharamkot on Tripadvisor",
-    "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/22/30/f4/caption.jpg?w=1200&h=1200&s=1"
   },
   {
     "file": "square-1.webp",
