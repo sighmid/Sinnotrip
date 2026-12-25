@@ -1,0 +1,35 @@
+FROM CAMPUS TO CLOUDS
+Photo guide for Priyanshu
+
+Extract the ZIP and open index.html to see the website locally. The photos and fonts are included.
+
+To change a picture, open the photos folder. Save your new picture as WebP, then replace the matching file using its exact name. For example, naddi-3.webp is the sunset, and dharamkot-2.webp is the second village photo. The number in each filename matches its position in that gallery. Refresh index.html to check the result.
+
+The cover uses cover.webp for wide screens and cover-mobile.webp for portrait screens. Use a wide 16:9 photo and a vertical 9:16 photo respectively. Keep the centre-left of each image clear of faces or important details so the title is readable.
+
+Dharamkot and surroundings     dharamkot-1 through 3
+McLeod Ganj Square             square-1 through 3
+Dalai Lama Temple              temple-1 through 3
+McLeod Ganj Market             market-1 and 2
+Bhagsunag Temple               bhagsu-1 through 3
+Bhagsu Waterfall               waterfall-1 through 3
+St. John in the Wilderness     church-1 through 3
+Dal Lake                       lake-1 through 3
+Naddi View Point               naddi-1 through 3
+HPCA Cricket Stadium           stadium-1 through 3
+State War Memorial             memorial-1 and 2
+Kotwali Bazaar                 bazaar-1 through 3
+
+For the hosted site, attach a new photo in this chat and tell me which location and number it replaces. I can update the live version. Changes you make to this ZIP only affect your local copy.
+
+For manual edits, update the corresponding photo descriptions in trip.js and the author, source and license in credits.js. The cover image descriptions and credit note are in index.html. The second and third landscape slides also use dharamkot-1.webp and naddi-3.webp. The closing section reuses naddi-3.webp. The three bazaar images are licensed for noncommercial use. The full photo credits are available in the website footer.
+
+The two opening images were made with the built-in OpenAI ImageGen tool. Their prompts follow.
+
+Wide cover
+
+Create a photorealistic 16:9 horizontal edge-to-edge atmospheric outdoor adventure editorial photograph for a cinematic Himalayan travel story. No text, no graphics. Wide vista over Dharamkot Himachal Pradesh towards the Dhauladhar range at sunset. Crisp mighty snow streaked jagged granite mountain range across the upper half, peach-orange alpenglow picking up the sharp sunlit snow on the summits, highest peak at 72% across and 22% down. Strips of warm pale gold apricot and dusty peach clouds blowing across a hazy light blue dusk sky. Rolling layers of dark deep blue-green Himalayan ridges and deodar pine forests fading into luminous soft amber mist in the valleys. Moody chiaroscuro. In foreground at the RIGHT third, at x=75%, a single small but very distinct young adult hiker with backpack standing on a projecting rough rocky outcrop, looking outwards into the majestic mountain panorama, back to camera wearing a bright burnt orange hiking shell with hood up, black pants, charcoal backpack. Entire hiker height about 18% of frame, head at 54% down and feet at 72%, silhouette outlined against bright hazy valley. Fir trees frame far right lower edge. Keep lower left two thirds dark, gently textured with deep petrol blue misty layered hills for later overlay of white title. Grand scale. Authentic natural film grain, exceptionally realistic detailed outdoor adventure photography, art-directed and evocative, high-end expedition magazine cover photograph, restrained color grading with luminous orange and dark petrol blue. No words, no logo, no borders, no lens flare, no UI.
+
+Mobile cover, based on the wide cover
+
+Recompose this exact adventure cover photograph as a vertical tall 9:16 phone wallpaper for mobile website. Keep the same photo-real scene, orange jacketed hiker, cinematic dusky petrol blue shadows, distant snow streaked jagged Dhauladhar range peaks in warm orange alpenglow, but change the composition to make the tiny hiker on a ledge distinctly LOWER RIGHT at x=75%, head at 69% down, feet at 83%. Make the hiker just 14% of frame height, looking away. The snow-capped range high at the TOP at 20% down with a rosy peach and blue sky. Middle frame between 30-60% down should be dark shadowy deep blue layered distant mountain ridges so there is clear space to add white text ourselves. Golden mist running up the valley behind the hiker, pine trees and rocky ledge underneath. No words, no logo, no graphics. Tall vertical photograph.
