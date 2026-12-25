@@ -100,7 +100,11 @@ article {grid-column:span 2}
 article h3,.info h3 {font-size:clamp(1.32rem,1.8vw,2rem);letter-spacing:-.03em;line-height:1.2;margin:.4em 0}
 article .time {color:#ff9d67!important;font-size:.84rem!important;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-top:1.5rem}
 .gallery {position:relative;background:#1a3038;aspect-ratio:1.15;overflow:hidden;border-radius:6px}
-#village .gallery {aspect-ratio:1/1}
+#village .gallery {aspect-ratio:1.18}
+.thumbnails {display:flex;gap:9px;margin-top:10px}
+.thumbnails button {border:2px solid transparent;padding:2px;border-radius:7px;overflow:hidden;width:clamp(60px,6vw,90px);height:clamp(48px,4.2vw,64px)}
+.thumbnails button[aria-pressed="true"] {border-color:var(--fire)}
+.thumbnails img {width:100%;height:100%;border-radius:3px}
 #day2 .gallery {aspect-ratio:1.55}
 .gallery .photo {display:block;width:100%;height:100%;touch-action:pan-y pinch-zoom;cursor:zoom-in}
 .gallery img {height:100%;width:100%;transition:transform 1s}

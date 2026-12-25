@@ -1,8 +1,8 @@
 const $ = selector => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const group = (key, title, photos, time, description) => ({key, title, photos, time, description});
-const village = group('dharamkot', 'Around Dharamkot', [
-  'Dhauladhar peaks between pine trees', 'Houses on the wooded hillside', 'Bunks and a mountain-facing window at Alt Life Dharamkot'
+const village = group('dharamkot', 'Alt Life Stays, Dharamkot', [
+  'Private room with a view at Alt Life Stays', 'Hillside view from the balcony', 'Friends gathered in the café at Alt Life'
 ]);
 const naddi = group('naddi', 'Naddi View Point', [
   'The Dhauladhar range from the viewpoint', 'Sunlit haze over the ridges', 'The last light over Naddi'
@@ -10,7 +10,7 @@ const naddi = group('naddi', 'Naddi View Point', [
 
 const days = [
   [
-    group('square', 'McLeod Ganj Square', ['People crossing McLeod Ganj Square', 'Colourful souvenir shops near the square', 'Shops around the square'], 'Early afternoon',
+    group('square', 'McLeod Ganj Square', ['Colourful souvenir shops near the square', 'People crossing McLeod Ganj Square'], 'Early afternoon',
       'Meet at the main square. Pick up a plate of momos or pause for chai before we walk down Temple Road.'),
     group('temple', 'Dalai Lama Temple', ['Painted temple façade in McLeod Ganj', 'A row of golden prayer wheels', 'Golden temple building against the mountains'], 'Afternoon',
       'Take a quiet walk through the Tsuglagkhang complex. Look for the prayer flags overhead and the rows of butter lamps.'),
@@ -20,7 +20,7 @@ const days = [
   [
     group('bhagsu', 'Bhagsunag Temple', ['The pool and red-roofed buildings at Bhagsunag Temple', 'The temple courtyard from the edge of the pool', 'White temple spire against the forested hillside'], 'Morning',
       'Begin at the temple courtyard and its spring-fed pool. From here we’ll follow the path towards the falls.'),
-    group('waterfall', 'Bhagsu Waterfall', ['Bhagsu Waterfall cascading through the green hillside', 'A cascade over the rocks'], 'Late morning',
+    group('waterfall', 'Bhagsu Waterfall', ['Bhagsu Waterfall cascading through the green hillside', 'A cascade over the rocks', 'The green valley along the waterfall trail'], 'Late morning',
       'Walk up for a closer view of the cascades if the path is open. Leave time for a slice of Bhagsu cake on the way back.'),
     group('church', 'St. John in the Wilderness', ['The stone church in sunlight', 'The bell tower framed by cedars', 'A path through the woods'], 'Afternoon',
       'Follow the shaded path under the deodars to the stone church. Take a moment to look up at the bell tower.'),
@@ -72,7 +72,7 @@ let activeGroup;
 let activePhoto;
 function setPhoto(image, place, index) {
   image.alt = place.photos[index];
-  image.src = 'photos/' + place.key + '-' + (index + 1) + '.webp';
+  image.src = 'photos/' + place.key + '-' + (index + 1) + '.webp?v=stay3';
 }
 function movePhoto(step) {
   const count = activeGroup.photos.length;
@@ -109,19 +109,42 @@ function gallery(place) {
     <span class="count" aria-live="polite"></span>
     <button class="round prev" aria-label="Previous ${place.title} photo"><svg><use href="#next"/></svg></button>
     <button class="round next" aria-label="Next ${place.title} photo"><svg><use href="#next"/></svg></button>`;
+  const thumbnails = document.createElement('div');
+  thumbnails.className = 'thumbnails';
   let index = 0;
   function change(step) {
     const count = place.photos.length;
     index = (index + step + count) % count;
+    thumbnails.querySelectorAll('button').forEach((button, i) => {
+      button.setAttribute('aria-pressed', i === index);
+    });
     const image = box.querySelector('img');
+    if (step) image.loading = 'eager';
     setPhoto(image, place, index);
     if (step && !reducedMotion.matches) image.animate([{opacity:.55},{opacity:1}], {duration:350});
     box.querySelector('.count').textContent = (index + 1) + ' / ' + count;
   }
-  change(0);
   controls(box, change);
   box.querySelector('.photo').onclick = () => showPhoto(place, index);
-  return box;
+
+  const galleryView = document.createElement('div');
+  galleryView.append(box);
+  if (['dharamkot', 'square', 'bhagsu', 'waterfall'].includes(place.key)) {
+    place.photos.forEach((_, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-label', 'Show ' + place.title + ' photo ' + (i + 1) + ' of ' + place.photos.length);
+      const thumb = new Image();
+      thumb.loading = 'lazy';
+      setPhoto(thumb, place, i);
+      button.append(thumb);
+      button.onclick = () => change(i - index);
+      thumbnails.append(button);
+    });
+    galleryView.append(thumbnails);
+  }
+  change(0);
+  return galleryView;
 }
 
 $('#village').append(gallery(village));
@@ -228,12 +251,12 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
 }
 
 $('#credits').onclick = () => $('#sources').showModal();
-const allPlaces = [village, ...days[0], ...days[1], naddi, ...days[2]];
+const allPlaces = [{key: 'dharamkot-view', title: 'Dharamkot landscape'}, village, ...days[0], ...days[1], naddi, ...days[2]];
 for (const place of allPlaces) {
   const title = document.createElement('h3');
   title.textContent = place.title;
   $('#sources div').append(title);
-  credits.filter(entry => entry.file.startsWith(place.key + '-')).forEach((entry,index) => {
+  credits.filter(entry => entry.file.replace(/(-\d+)?\.webp$/, '') === place.key).forEach((entry,index) => {
     const line = document.createElement('p');
     line.innerHTML = `${index + 1}. <a target="_blank" rel="noopener" href="${entry.source}">${entry.author}</a>`;
     if (entry.terms) {

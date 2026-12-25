@@ -3,16 +3,16 @@ Photo guide for Priyanshu
 
 Extract the ZIP and open index.html to see the website locally. The photos and fonts are included.
 
-To change a picture, open the photos folder. Save your new picture as WebP, then replace the matching file using its exact name. For example, naddi-3.webp is the sunset, and dharamkot-2.webp is the second village photo. The number in each filename matches its position in that gallery. Refresh index.html to check the result.
+To change a picture, open the photos folder. Save your new picture as WebP, then replace the matching file using its exact name. For example, naddi-3.webp is the sunset, and dharamkot-2.webp is the second hotel photo. The number in each filename matches its position in that gallery. Refresh index.html to check the result.
 
 The cover uses cover.webp for wide screens and cover-mobile.webp for portrait screens. Use a wide 16:9 photo and a vertical 9:16 photo respectively. Keep the centre-left of each image clear of faces or important details so the title is readable.
 
-Dharamkot and surroundings     dharamkot-1 through 3
-McLeod Ganj Square             square-1 through 3
+Alt Life Stays, Dharamkot     dharamkot-1 through 3
+McLeod Ganj Square             square-1 and 2
 Dalai Lama Temple              temple-1 through 3
 McLeod Ganj Market             market-1 and 2
 Bhagsunag Temple               bhagsu-1 through 3
-Bhagsu Waterfall               waterfall-1 and 2
+Bhagsu Waterfall               waterfall-1 through 3
 St. John in the Wilderness     church-1 through 3
 Dal Lake                       lake-1 through 3
 Naddi View Point               naddi-1 through 3
@@ -22,7 +22,7 @@ Kotwali Bazaar                 bazaar-1 through 3
 
 For the hosted site, attach a new photo in this chat and tell me which location and number it replaces. I can update the live version. Changes you make to this ZIP only affect your local copy.
 
-For manual edits, update the corresponding photo descriptions in trip.js and the author, source and license in credits.js. The cover image descriptions and credit note are in index.html. The second and third landscape slides also use dharamkot-1.webp and naddi-3.webp. The closing section reuses naddi-3.webp. The three bazaar images are licensed for noncommercial use. The full photo credits are available in the website footer.
+For manual edits, update the corresponding photo descriptions in trip.js and the author, source and license in credits.js. The cover image descriptions and credit note are in index.html. The second and third landscape slides also use dharamkot-view.webp and naddi-3.webp. The closing section reuses naddi-3.webp. The three bazaar images are licensed for noncommercial use. The full photo credits are available in the website footer.
 
 The two opening images were made with the built-in OpenAI ImageGen tool. Their prompts follow.
 

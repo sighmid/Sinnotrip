@@ -1,39 +1,35 @@
 const credits = [
   {
-    "file": "dharamkot-1.webp",
+    "file": "dharamkot-view.webp",
     "author": "Photos Worldwide",
     "source": "https://commons.wikimedia.org/wiki/File:Dhauladhar_from_Dharamakot_Himachal.jpg",
     "license": "CC0",
     "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
+    "file": "dharamkot-1.webp",
+    "author": "Alt Life Stays, Dharamkot on Tripadvisor",
+    "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/22/32/1e/caption.jpg?w=1200&h=1200&s=1"
+  },
+  {
     "file": "dharamkot-2.webp",
-    "author": "Tanvi.sharmaaa",
-    "source": "https://commons.wikimedia.org/wiki/File:Multicolored_Houses_at_Dharamkot_Village.jpg",
-    "license": "CC BY 4.0",
-    "terms": "https://creativecommons.org/licenses/by/4.0/"
+    "author": "Alt Life Stays, Dharamkot on Tripadvisor",
+    "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/22/31/f6/wake-up-to-peaceful-himalayan.jpg?w=1200&h=1200&s=1"
   },
   {
     "file": "dharamkot-3.webp",
-    "author": "Alt Life Dharamkot",
-    "source": "https://altlifestays.com/images/uploads/492/2444_2807__1___1_.jpg"
+    "author": "Alt Life Stays, Dharamkot on Tripadvisor",
+    "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/22/30/f4/caption.jpg?w=1200&h=1200&s=1"
   },
   {
     "file": "square-1.webp",
-    "author": "YouTube video thumbnail",
-    "source": "https://www.youtube.com/watch?v=-PTIEN10NRA"
-  },
-  {
-    "file": "square-2.webp",
     "author": "Dreamstime",
     "source": "https://thumbs.dreamstime.com/b/main-square-mcleodganj-dharamshala-heart-mcleod-ganj-famous-tourist-mcleodganj-may-main-square-mcleodganj-281174907.jpg"
   },
   {
-    "file": "square-3.webp",
-    "author": "Gerd Eichmann",
-    "source": "https://commons.wikimedia.org/wiki/File:Dharamsala-McLeod_Ganj-22-Platz-2016-gje.jpg",
-    "license": "CC BY 4.0",
-    "terms": "https://creativecommons.org/licenses/by/4.0/"
+    "file": "square-2.webp",
+    "author": "YouTube video thumbnail",
+    "source": "https://www.youtube.com/watch?v=-PTIEN10NRA"
   },
   {
     "file": "temple-1.webp",
@@ -90,6 +86,13 @@ const credits = [
     "source": "https://commons.wikimedia.org/wiki/File:Bhagsunag_Waterfall_Pan.JPG",
     "license": "CC BY-SA 4.0",
     "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "waterfall-3.webp",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Valley_View_from_Bhagsu_-_Near_McLeod_Ganj_-_Himachal_Pradesh_-_India_(26811668835).jpg",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   {
     "file": "church-1.webp",
