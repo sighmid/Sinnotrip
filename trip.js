@@ -2,7 +2,7 @@ const $ = selector => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const group = (key, title, photos, time, description) => ({key, title, photos, time, description});
 const village = group('dharamkot', 'Around Dharamkot', [
-  'Dhauladhar peaks between pine trees', 'Houses on the wooded hillside', 'A lane lined with shops'
+  'Dhauladhar peaks between pine trees', 'Houses on the wooded hillside', 'Bunks and a mountain-facing window at Alt Life Dharamkot'
 ]);
 const naddi = group('naddi', 'Naddi View Point', [
   'The Dhauladhar range from the viewpoint', 'Sunlit haze over the ridges', 'The last light over Naddi'
@@ -10,17 +10,17 @@ const naddi = group('naddi', 'Naddi View Point', [
 
 const days = [
   [
-    group('square', 'McLeod Ganj Square', ['The corner at the main square', 'Shops around the square', 'Pedestrians in the market'], 'Early afternoon',
+    group('square', 'McLeod Ganj Square', ['People crossing McLeod Ganj Square', 'Colourful souvenir shops near the square', 'Shops around the square'], 'Early afternoon',
       'Meet at the main square. Pick up a plate of momos or pause for chai before we walk down Temple Road.'),
-    group('temple', 'Dalai Lama Temple', ['Prayer flags at the temple gateway', 'Buddha statue in the temple', 'The butter lamp pavilion'], 'Afternoon',
+    group('temple', 'Dalai Lama Temple', ['Painted temple façade in McLeod Ganj', 'A row of golden prayer wheels', 'Golden temple building against the mountains'], 'Afternoon',
       'Take a quiet walk through the Tsuglagkhang complex. Look for the prayer flags overhead and the rows of butter lamps.'),
     group('market', 'McLeod Ganj Market', ['Colourful ornaments on a market stall', 'Streetlights in the market after dark'], 'Evening',
       'Browse the little stalls for jewellery and souvenirs, then find a table with friends for a bowl of thukpa.')
   ],
   [
-    group('bhagsu', 'Bhagsunag Temple', ['The temple entrance', 'The pool in the courtyard', 'Bells and garlands'], 'Morning',
+    group('bhagsu', 'Bhagsunag Temple', ['The pool and red-roofed buildings at Bhagsunag Temple', 'The temple courtyard from the edge of the pool', 'White temple spire against the forested hillside'], 'Morning',
       'Begin at the temple courtyard and its spring-fed pool. From here we’ll follow the path towards the falls.'),
-    group('waterfall', 'Bhagsu Waterfall', ['The falls against green hills', 'A cascade over the rocks', 'The valley along the trail'], 'Late morning',
+    group('waterfall', 'Bhagsu Waterfall', ['Bhagsu Waterfall cascading through the green hillside', 'A cascade over the rocks'], 'Late morning',
       'Walk up for a closer view of the cascades if the path is open. Leave time for a slice of Bhagsu cake on the way back.'),
     group('church', 'St. John in the Wilderness', ['The stone church in sunlight', 'The bell tower framed by cedars', 'A path through the woods'], 'Afternoon',
       'Follow the shaded path under the deodars to the stone church. Take a moment to look up at the bell tower.'),
@@ -30,7 +30,7 @@ const days = [
   [
     group('stadium', 'HPCA Cricket Stadium', ['The pavilion against the mountains', 'Cricket below snow-covered peaks', 'The stadium from outside'], 'Morning · Subject to access',
       'Visit the stadium while the stands are open to visitors. Match days and other events can change access.'),
-    group('memorial', 'State War Memorial', ['Commemorative artwork at the memorial', 'A visitor beside a tank exhibit'], 'Afternoon · Optional',
+    group('memorial', 'State War Memorial', ['Commemorative artwork at the memorial', 'Red steps leading up to the memorial and fountains', 'The memorial gardens from the tree-lined approach'], 'Afternoon · Optional',
       'If time allows, walk through the pine-shaded grounds and visit the memorial dedicated to soldiers from Himachal Pradesh.'),
     group('bazaar', 'Kotwali Bazaar', ['Shops on the main street', 'Embroidered fabrics on display', 'A shopping lane in Kotwali Bazaar'], 'Evening',
       'Explore the fabric shops and side streets, grab something to eat and meet up for the night journey to Meerut.')
@@ -235,7 +235,15 @@ for (const place of allPlaces) {
   $('#sources div').append(title);
   credits.filter(entry => entry.file.startsWith(place.key + '-')).forEach((entry,index) => {
     const line = document.createElement('p');
-    line.innerHTML = `${index + 1}. <a target="_blank" rel="noopener" href="${entry.source}">${entry.author}</a> · <a target="_blank" rel="noopener" href="${entry.terms}">${entry.license}</a>`;
+    line.innerHTML = `${index + 1}. <a target="_blank" rel="noopener" href="${entry.source}">${entry.author}</a>`;
+    if (entry.terms) {
+      const license = document.createElement('a');
+      license.target = '_blank';
+      license.rel = 'noopener';
+      license.href = entry.terms;
+      license.textContent = entry.license;
+      line.append(' · ', license);
+    }
     $('#sources div').append(line);
   });
 }

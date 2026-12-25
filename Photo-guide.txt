@@ -12,12 +12,12 @@ McLeod Ganj Square             square-1 through 3
 Dalai Lama Temple              temple-1 through 3
 McLeod Ganj Market             market-1 and 2
 Bhagsunag Temple               bhagsu-1 through 3
-Bhagsu Waterfall               waterfall-1 through 3
+Bhagsu Waterfall               waterfall-1 and 2
 St. John in the Wilderness     church-1 through 3
 Dal Lake                       lake-1 through 3
 Naddi View Point               naddi-1 through 3
 HPCA Cricket Stadium           stadium-1 through 3
-State War Memorial             memorial-1 and 2
+State War Memorial             memorial-1 through 3
 Kotwali Bazaar                 bazaar-1 through 3
 
 For the hosted site, attach a new photo in this chat and tell me which location and number it replaces. I can update the live version. Changes you make to this ZIP only affect your local copy.

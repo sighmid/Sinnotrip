@@ -15,52 +15,40 @@ const credits = [
   },
   {
     "file": "dharamkot-3.webp",
-    "author": "Tanvi.sharmaaa",
-    "source": "https://commons.wikimedia.org/wiki/File:Street_of_Dharamkot.jpg",
-    "license": "CC BY 4.0",
-    "terms": "https://creativecommons.org/licenses/by/4.0/"
+    "author": "Alt Life Dharamkot",
+    "source": "https://altlifestays.com/images/uploads/492/2444_2807__1___1_.jpg"
   },
   {
     "file": "square-1.webp",
-    "author": "Gerd Eichmann",
-    "source": "https://commons.wikimedia.org/wiki/File:Dharamsala-McLeod_Ganj-24-Platz-2016-gje.jpg",
-    "license": "CC BY 4.0",
-    "terms": "https://creativecommons.org/licenses/by/4.0/"
+    "author": "YouTube video thumbnail",
+    "source": "https://www.youtube.com/watch?v=-PTIEN10NRA"
   },
   {
     "file": "square-2.webp",
+    "author": "Dreamstime",
+    "source": "https://thumbs.dreamstime.com/b/main-square-mcleodganj-dharamshala-heart-mcleod-ganj-famous-tourist-mcleodganj-may-main-square-mcleodganj-281174907.jpg"
+  },
+  {
+    "file": "square-3.webp",
     "author": "Gerd Eichmann",
     "source": "https://commons.wikimedia.org/wiki/File:Dharamsala-McLeod_Ganj-22-Platz-2016-gje.jpg",
     "license": "CC BY 4.0",
     "terms": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
-    "file": "square-3.webp",
-    "author": "Gerd Eichmann",
-    "source": "https://commons.wikimedia.org/wiki/File:Dharamsala-McLeod_Ganj-26-Platz-2016-gje.jpg",
-    "license": "CC BY 4.0",
-    "terms": "https://creativecommons.org/licenses/by/4.0/"
-  },
-  {
     "file": "temple-1.webp",
-    "author": "Himalayanlens",
-    "source": "https://commons.wikimedia.org/wiki/File:Thekchen_Choeling_Monastery.jpg",
-    "license": "CC BY-SA 4.0",
-    "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "author": "Himalayan Adrenaline",
+    "source": "https://www.himalayanadrenaline.com/wp-content/uploads/2022/09/Dalailama_temple_McLeod_Ganj-scaled-e1673696699231.jpg"
   },
   {
     "file": "temple-2.webp",
-    "author": "Balajijagadesh",
-    "source": "https://commons.wikimedia.org/wiki/File:Inside_Dalai_lama_temple_Dharamsala.jpg",
-    "license": "CC BY-SA 3.0",
-    "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+    "author": "Visit Places India",
+    "source": "https://visitplacesindia.com/wp-content/uploads/2024/12/dalai-lama-temple.jpg"
   },
   {
     "file": "temple-3.webp",
-    "author": "Aleksandr Zykov",
-    "source": "https://commons.wikimedia.org/wiki/File:Aleksandr_Zykov_Butter_Lamps.jpg",
-    "license": "CC BY-SA 2.0",
-    "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
+    "author": "Espiritual India",
+    "source": "https://www.espiritualindia.com/blog/wp-content/uploads/2025/08/McLeod-Ganj-Dalai-Lama-Temple-1024x581.jpg"
   },
   {
     "file": "market-1.webp",
@@ -78,31 +66,23 @@ const credits = [
   },
   {
     "file": "bhagsu-1.webp",
-    "author": "GhumakkadiIndia",
-    "source": "https://commons.wikimedia.org/wiki/File:Bhagsu_Nag_Temple_in_Dharamshala,_Himachal_Pradesh.jpg",
-    "license": "CC0",
-    "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "author": "EaseMyTrip",
+    "source": "https://www.easemytrip.com/travel/img/bhagsunag-temple.jpg"
   },
   {
     "file": "bhagsu-2.webp",
-    "author": "GhumakkadiIndia",
-    "source": "https://commons.wikimedia.org/wiki/File:Pool_view_from_the_temple_at_Bhagsu_Nag_Temple_in_Dharamshala,_Himachal_Pradesh.jpg",
-    "license": "CC0",
-    "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "author": "TripXL",
+    "source": "https://tripxl.com/blog/wp-content/uploads/2024/07/Bhagsunag-Temple.jpg"
   },
   {
     "file": "bhagsu-3.webp",
-    "author": "Sriharsha",
-    "source": "https://commons.wikimedia.org/wiki/File:Sriharsha,_Garlands_and_Bells_at_Bhagsu_Nag_Temple.jpg",
-    "license": "CC BY-SA 2.0",
-    "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
+    "author": "IMVoyager",
+    "source": "https://imvoyager.com/wp-content/uploads/2022/06/Holy-Bhagsunag-Temple-And-Bhagsunag-Waterfall-Mcleodganj-.jpg"
   },
   {
     "file": "waterfall-1.webp",
-    "author": "Vaibhavraj241",
-    "source": "https://commons.wikimedia.org/wiki/File:Bhagsu_falls_,_Dharmashala.jpg",
-    "license": "CC BY-SA 4.0",
-    "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "author": "Himalayan Adrenaline",
+    "source": "https://www.himalayanadrenaline.com/wp-content/uploads/2026/04/bhagsunag-waterfall.jpg"
   },
   {
     "file": "waterfall-2.webp",
@@ -110,13 +90,6 @@ const credits = [
     "source": "https://commons.wikimedia.org/wiki/File:Bhagsunag_Waterfall_Pan.JPG",
     "license": "CC BY-SA 4.0",
     "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
-  {
-    "file": "waterfall-3.webp",
-    "author": "Adam Jones from Kelowna, BC, Canada",
-    "source": "https://commons.wikimedia.org/wiki/File:Valley_View_from_Bhagsu_-_Near_McLeod_Ganj_-_Himachal_Pradesh_-_India_(26811668835).jpg",
-    "license": "CC BY-SA 2.0",
-    "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   {
     "file": "church-1.webp",
@@ -190,10 +163,13 @@ const credits = [
   },
   {
     "file": "memorial-2.webp",
-    "author": "Editorq35",
-    "source": "https://commons.wikimedia.org/wiki/File:Destroyed_Pakistani_tank_by_Indian_Army_at_India-Pakistan_War_memorial_at_Dharmsala.jpg",
-    "license": "CC BY-SA 4.0",
-    "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "author": "Tripadvisor",
+    "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/30/ae/c5/caption.jpg?w=1200&h=1200&s=1"
+  },
+  {
+    "file": "memorial-3.webp",
+    "author": "Incredible India",
+    "source": "https://s7ap1.scene7.com/is/image/incredibleindia/war-memorial-dharamshala-himachal-pradesh-3-attr-hero?qlt=82&ts=1726731204868"
   },
   {
     "file": "bazaar-1.webp",
